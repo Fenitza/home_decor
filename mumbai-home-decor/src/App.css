@@ -1,0 +1,38 @@
+.header{
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(41, 60, 81);
+  padding: 1rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.header_logo img{
+  height: 100px;
+}
+
+.header_nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.nav_links{
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  text-decoration: none;
+}
+
+.nav_links a{
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.nav_links a:hover{
+  background-color: rgba(255, 255, 255, 0.1);
+}
