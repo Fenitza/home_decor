@@ -1,18 +1,38 @@
 .header{
   display: flex;
+  flex-direction: row;
+  align-items: center;
   justify-content: space-between;
   background-color: rgb(41, 60, 81);
   padding: 1rem;
   box-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
 
+.header_logo{
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-left: 2rem;
+}
+
 .header_logo img{
-  height: 100px;
+  height: 120px;
+ 
+}
+
+.header_logo h1{
+  color: white;
+  font-size: 1.5rem;
+  margin: 0;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: bold;
+  color:bisque;
 }
 
 .header_nav{
   display: flex;
   justify-content: space-between;
+  padding-right: 2rem;
   align-items: center;
   color: white;
 }
@@ -35,4 +55,61 @@
 
 .nav_links a:hover{
   background-color: rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 600px){
+  .header{
+    flex-direction: column;
+    align-items: center;
+    
+  }
+
+  .header_logo{
+    margin-bottom: 1rem;
+    height: 80px;
+  }
+
+  .header_nav{
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-right: 0;
+    font-size: 1rem;
+    justify-content: center;
+  }
+}
+
+/* Home cards */
+.home{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.home h1{
+  font-size: 2rem;
+  margin: 0;
+  color: rgb(41, 60, 81);
+}
+
+.home p{
+  font-size: 1.05rem;
+  text-align: center;
+  max-width: 600px;
+  color: rgb(41, 60, 81);
+  margin: 0;
+}
+
+.products{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+  align-items: center;
+  justify-content: center;
+  border: solid 1px rgb(41, 60, 81);
+  border-radius: 8px;
+  margin: 2rem;
 }
